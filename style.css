@@ -1,0 +1,39 @@
+#countlabel{
+    display: block;
+font-size: 35px;
+font-family: Arial;
+text-align: center;
+}
+#Container
+{
+    text-align: center;
+}
+.btn{
+    padding:10px 15px;
+    font-size: 18px;
+    background-color: rgb(165, 108, 43);
+    border-color: rgb(57, 25, 131);
+    color:white
+}
+.btn:hover{
+    background-color: antiquewhite;
+    color:black
+}
+.login{
+    text-align: center;
+    background-color: darkseagreen;
+}
+.login a{
+    text-decoration: underline;
+    color:brown;
+}
+.login h3{
+    color:#321da7;
+}
+#myH2{
+    color:#073123;
+}
+h2{
+    text-decoration: underline;
+    color:#353d9b;
+}

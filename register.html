@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Registration</title>
+</head>
+<body>
+    <form>
+    <div class="login">
+        <h2>Registration Form</h2>
+        <h3 id ="myH2"></h3>
+        <label>Full Name</label>
+        <input type = "text" id ="firstname" name="firstname" placeholder="First name" required>   
+        <span class="error" id="firstnameError"></span>
+        <input type = "text" id ="lastname" name="lastname" placeholder="Last name" required><br>
+        <span class="error" id="firstnameError"></span>
+        <label>Username</label>
+        <input type = "text" id ="username" name="username" placeholder="Username" required><br>
+        <label>Password</label>
+        <input type="password" id="password" name="password" placeholder="password" required><br>
+        <label>Gender</label>
+        <input type="radio" id="male" name="gender" value="male"><label>Male</label>
+        <input type="radio" id="female" name="gender" value="female"><label>Female</label><br>
+        <label>Age</label>
+        <input type ="number" name="age" placeholder="Enter age" required>
+        <br>
+        <label>Upload an image</label>
+        <input type="file" name="image"><br>
+        <input type="checkbox" id="checkbox" required><label>I accept the terms & conditions</label><br>
+        <button type="submit" id = "regis" disabled>Register</button>
+    <script src="register.js"></script>
+    </div>
+</form>
+</body>
+</html>
